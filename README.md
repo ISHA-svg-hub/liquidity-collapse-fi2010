@@ -2,7 +2,6 @@
 
 Code and results for onset-level liquidity-collapse prediction on FI-2010.
 
-**Author:** Isha Sonawane, Vishwakarma University, Pune, India
 
 ## Key findings
 

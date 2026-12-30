@@ -1,0 +1,31 @@
+hybrid 0 val 0.1341 test 0.1045
+hybrid 1 val 0.1341 test 0.1045
+hybrid 2 val 0.1341 test 0.1045
+hybrid 3 val 0.1413 test 0.0797
+hybrid 4 val 0.1341 test 0.1045
+{'qs': 95, 'qd': 5, 'H': 30, 'model': 'Current-state logit', 'events': 13, 'base_rate': np.float64(0.0027328178631550563), 'ap': np.float64(0.04533212891689185), 'auc': np.float64(0.8240619772103922)}
+{'qs': 95, 'qd': 5, 'H': 30, 'model': 'HAR logit', 'events': 13, 'base_rate': np.float64(0.0027328178631550563), 'ap': np.float64(0.044503391191692915), 'auc': np.float64(0.8261837881024412)}
+{'qs': 95, 'qd': 5, 'H': 30, 'model': 'Self-exciting (Hawkes-type) logit', 'events': 13, 'base_rate': np.float64(0.0027328178631550563), 'ap': np.float64(0.0484717405304467), 'auc': np.float64(0.8392555427268609)}
+{'qs': 95, 'qd': 5, 'H': 30, 'model': 'XGBoost', 'events': 13, 'base_rate': np.float64(0.0027328178631550563), 'ap': np.float64(0.023009845144955084), 'auc': np.float64(0.8129823792194633)}
+{'qs': 95, 'qd': 5, 'H': 30, 'model': 'TCN+LSTM+Attention', 'events': 13, 'base_rate': np.float64(0.0027328178631550563), 'ap': np.float64(0.014317074594981244), 'auc': np.float64(0.7569976924588385)}
+{'qs': 85, 'qd': 15, 'H': 30, 'model': 'Current-state logit', 'events': 194, 'base_rate': np.float64(0.04083072040232749), 'ap': np.float64(0.1435598814414629), 'auc': np.float64(0.6864191920526619)}
+{'qs': 85, 'qd': 15, 'H': 30, 'model': 'HAR logit', 'events': 194, 'base_rate': np.float64(0.04083072040232749), 'ap': np.float64(0.11438007722991202), 'auc': np.float64(0.6926166042149222)}
+{'qs': 85, 'qd': 15, 'H': 30, 'model': 'Self-exciting (Hawkes-type) logit', 'events': 194, 'base_rate': np.float64(0.04083072040232749), 'ap': np.float64(0.12401101069173116), 'auc': np.float64(0.7127684197830523)}
+{'qs': 85, 'qd': 15, 'H': 30, 'model': 'XGBoost', 'events': 194, 'base_rate': np.float64(0.04083072040232749), 'ap': np.float64(0.1335426471443163), 'auc': np.float64(0.7546056839123703)}
+{'qs': 85, 'qd': 15, 'H': 30, 'model': 'TCN+LSTM+Attention', 'events': 194, 'base_rate': np.float64(0.04083072040232749), 'ap': np.float64(0.0853933956946029), 'auc': np.float64(0.688632602704473)}
+{'qs': 80, 'qd': 20, 'H': 30, 'model': 'Current-state logit', 'events': 299, 'base_rate': np.float64(0.0640917794281411), 'ap': np.float64(0.17414225765452357), 'auc': np.float64(0.6761451189212557)}
+{'qs': 80, 'qd': 20, 'H': 30, 'model': 'HAR logit', 'events': 299, 'base_rate': np.float64(0.0640917794281411), 'ap': np.float64(0.165362371807097), 'auc': np.float64(0.691405590604429)}
+{'qs': 80, 'qd': 20, 'H': 30, 'model': 'Self-exciting (Hawkes-type) logit', 'events': 299, 'base_rate': np.float64(0.0640917794281411), 'ap': np.float64(0.20583216133297066), 'auc': np.float64(0.7316925295965623)}
+{'qs': 80, 'qd': 20, 'H': 30, 'model': 'XGBoost', 'events': 299, 'base_rate': np.float64(0.0640917794281411), 'ap': np.float64(0.22571535851010868), 'auc': np.float64(0.7556763825639226)}
+{'qs': 80, 'qd': 20, 'H': 30, 'model': 'TCN+LSTM+Attention', 'events': 299, 'base_rate': np.float64(0.0640917794281411), 'ap': np.float64(0.13823274329953053), 'auc': np.float64(0.6977326203122726)}
+{'qs': 90, 'qd': 10, 'H': 10, 'model': 'Current-state logit', 'events': 90, 'base_rate': np.float64(0.0065176079339628245), 'ap': np.float64(0.07128461381690014), 'auc': np.float64(0.8288164616126127)}
+{'qs': 90, 'qd': 10, 'H': 10, 'model': 'HAR logit', 'events': 90, 'base_rate': np.float64(0.0065176079339628245), 'ap': np.float64(0.07298880034080406), 'auc': np.float64(0.813893336500938)}
+{'qs': 90, 'qd': 10, 'H': 10, 'model': 'Self-exciting (Hawkes-type) logit', 'events': 90, 'base_rate': np.float64(0.0065176079339628245), 'ap': np.float64(0.06953947513091883), 'auc': np.float64(0.8540859979092857)}
+{'qs': 90, 'qd': 10, 'H': 10, 'model': 'XGBoost', 'events': 90, 'base_rate': np.float64(0.0065176079339628245), 'ap': np.float64(0.06848774812661662), 'auc': np.float64(0.8580053255379125)}
+{'qs': 90, 'qd': 10, 'H': 10, 'model': 'TCN+LSTM+Attention', 'events': 90, 'base_rate': np.float64(0.0065176079339628245), 'ap': np.float64(0.03677572268883466), 'auc': np.float64(0.80178707711087)}
+{'qs': 90, 'qd': 10, 'H': 100, 'model': 'Current-state logit', 'events': 89, 'base_rate': np.float64(0.05662866437303711), 'ap': np.float64(0.13466613404817845), 'auc': np.float64(0.6237147215556103)}
+{'qs': 90, 'qd': 10, 'H': 100, 'model': 'HAR logit', 'events': 89, 'base_rate': np.float64(0.05662866437303711), 'ap': np.float64(0.13360559923211207), 'auc': np.float64(0.6117055990290192)}
+{'qs': 90, 'qd': 10, 'H': 100, 'model': 'Self-exciting (Hawkes-type) logit', 'events': 89, 'base_rate': np.float64(0.05662866437303711), 'ap': np.float64(0.1404223222584442), 'auc': np.float64(0.6924587744874706)}
+{'qs': 90, 'qd': 10, 'H': 100, 'model': 'XGBoost', 'events': 89, 'base_rate': np.float64(0.05662866437303711), 'ap': np.float64(0.09780733048563395), 'auc': np.float64(0.6414501719232937)}
+{'qs': 90, 'qd': 10, 'H': 100, 'model': 'TCN+LSTM+Attention', 'events': 89, 'base_rate': np.float64(0.05662866437303711), 'ap': np.float64(0.07274554028370196), 'auc': np.float64(0.5610516292847999)}
+DONE

@@ -1,0 +1,30 @@
+{'protocol': 'strict', 'model': 'Current-state logit', 'base': np.float64(0.018613855493393644), 'ap': np.float64(0.10448660486270717), 'auc': np.float64(0.725949117746905)}
+{'protocol': 'strict', 'model': 'XGBoost', 'base': np.float64(0.018613855493393644), 'ap': np.float64(0.07697115882958029), 'auc': np.float64(0.7176598230489701)}
+{'protocol': 'strict', 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.018613855493393644), 'ap': np.float64(0.057035692570703844), 'auc': np.float64(0.7446150205185195)}
+{'protocol': 'loose target', 'model': 'Current-state logit', 'base': np.float64(0.022799827595023633), 'ap': np.float64(0.15821976055667517), 'auc': np.float64(0.7651978453596389)}
+{'protocol': 'loose target', 'model': 'XGBoost', 'base': np.float64(0.022799827595023633), 'ap': np.float64(0.20031551146566107), 'auc': np.float64(0.7936278772339862)}
+{'protocol': 'loose target', 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.022799827595023633), 'ap': np.float64(0.10598225487284457), 'auc': np.float64(0.7647802853307183)}
+{'protocol': 'loose target + shuffled split', 'model': 'Current-state logit', 'base': np.float64(0.03207342855669572), 'ap': np.float64(0.1679158606635613), 'auc': np.float64(0.7320817859774116)}
+{'protocol': 'loose target + shuffled split', 'model': 'XGBoost', 'base': np.float64(0.03207342855669572), 'ap': np.float64(0.4001810724633927), 'auc': np.float64(0.904798268490202)}
+{'protocol': 'loose target + shuffled split', 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.03207342855669572), 'ap': np.float64(0.7574674288820097), 'auc': np.float64(0.9904805082045159)}
+{'stock': 1, 'model': 'Current-state logit', 'base': np.float64(0.05975740278273279), 'ap': np.float64(0.20389655621366284), 'auc': np.float64(0.7036890108365401)}
+{'stock': 1, 'model': 'Microstructure logit', 'base': np.float64(0.05975740278273279), 'ap': np.float64(0.2044457990671192), 'auc': np.float64(0.6390392941383011)}
+{'stock': 1, 'model': 'XGBoost', 'base': np.float64(0.05975740278273279), 'ap': np.float64(0.11523634526824236), 'auc': np.float64(0.5745716494363697)}
+{'stock': 1, 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.05975740278273279), 'ap': np.float64(0.08467025970798026), 'auc': np.float64(0.5388144649546801)}
+{'stock': 2, 'model': 'Current-state logit', 'base': np.float64(0.01761278959490584), 'ap': np.float64(0.26356763950972667), 'auc': np.float64(0.7559153644590136)}
+{'stock': 2, 'model': 'Microstructure logit', 'base': np.float64(0.01761278959490584), 'ap': np.float64(0.12275719558028683), 'auc': np.float64(0.8779054937308972)}
+{'stock': 2, 'model': 'XGBoost', 'base': np.float64(0.01761278959490584), 'ap': np.float64(0.07336826887742225), 'auc': np.float64(0.8499161919310865)}
+{'stock': 2, 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.01761278959490584), 'ap': np.float64(0.06730610232738778), 'auc': np.float64(0.8095266946184062)}
+{'stock': 3, 'model': 'Current-state logit', 'base': np.float64(0.022797394583476176), 'ap': np.float64(0.12139491357109264), 'auc': np.float64(0.6610060413487675)}
+{'stock': 3, 'model': 'Microstructure logit', 'base': np.float64(0.022797394583476176), 'ap': np.float64(0.07178949480299615), 'auc': np.float64(0.751074826273718)}
+{'stock': 3, 'model': 'XGBoost', 'base': np.float64(0.022797394583476176), 'ap': np.float64(0.09228493866764292), 'auc': np.float64(0.6761870196891984)}
+{'stock': 3, 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.022797394583476176), 'ap': np.float64(0.04444083280040429), 'auc': np.float64(0.6936963830159506)}
+{'stock': 4, 'model': 'Current-state logit', 'base': np.float64(0.01711198809600828), 'ap': np.float64(0.07008058906559182), 'auc': np.float64(0.7245335149139912)}
+{'stock': 4, 'model': 'Microstructure logit', 'base': np.float64(0.01711198809600828), 'ap': np.float64(0.03769393202278846), 'auc': np.float64(0.7222189836605404)}
+{'stock': 4, 'model': 'XGBoost', 'base': np.float64(0.01711198809600828), 'ap': np.float64(0.03797401129998036), 'auc': np.float64(0.6087962826150726)}
+{'stock': 4, 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.01711198809600828), 'ap': np.float64(0.02951313822772482), 'auc': np.float64(0.7152101382395779)}
+{'stock': 5, 'model': 'Current-state logit', 'base': np.float64(0.013659690558406623), 'ap': np.float64(0.08185451461206264), 'auc': np.float64(0.8107408990824876)}
+{'stock': 5, 'model': 'Microstructure logit', 'base': np.float64(0.013659690558406623), 'ap': np.float64(0.06540310738738421), 'auc': np.float64(0.7884420478991847)}
+{'stock': 5, 'model': 'XGBoost', 'base': np.float64(0.013659690558406623), 'ap': np.float64(0.06368495721121128), 'auc': np.float64(0.7791740086070755)}
+{'stock': 5, 'model': 'TCN+LSTM+Attention', 'base': np.float64(0.013659690558406623), 'ap': np.float64(0.031632860144466445), 'auc': np.float64(0.6497531897797811)}
+DONE

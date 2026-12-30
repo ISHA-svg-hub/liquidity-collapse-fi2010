@@ -1,0 +1,45 @@
+train 206878 positives 5345 events 187
+val 35831 positives 1295 events 48
+d8 53624 positives 921 events 34
+d9 49793 positives 1311 events 47
+d10 30999 positives 270 events 9
+test 134416 positives 2502 events 90
+Current-state rule 0.09006484851397409
+Current-state logit 0.10448660486270717
+HAR logit 0.09533761390764198
+Self-exciting (Hawkes-type) logit 0.09453113863988047
+Microstructure logit 0.09734591657634173
+Random forest 0.08936433393743715
+XGBoost 0.07697115882958029
+XGBoost without spread/depth state 0.036038314394549
+TCN+LSTM+Attention 0 val 0.0911 test 0.0508 5 27713 34 s
+TCN+LSTM+Attention 1 val 0.1047 test 0.0662 5 27713 31 s
+TCN+LSTM+Attention 2 val 0.0942 test 0.0541 5 27713 28 s
+TCN+LSTM+Attention 3 val 0.0902 test 0.0431 5 27713 25 s
+TCN+LSTM+Attention 4 val 0.0969 test 0.0554 5 27713 28 s
+LSTM 0 val 0.073 test 0.0616 5 17713 15 s
+LSTM 1 val 0.0879 test 0.0688 5 17713 17 s
+LSTM 2 val 0.0835 test 0.073 5 17713 17 s
+LSTM 3 val 0.0945 test 0.0678 5 17713 17 s
+LSTM 4 val 0.0851 test 0.0695 5 17713 16 s
+LSTM+Attention 0 val 0.0758 test 0.069 5 19361 22 s
+LSTM+Attention 1 val 0.0876 test 0.072 5 19361 21 s
+LSTM+Attention 2 val 0.0811 test 0.0664 5 19361 19 s
+LSTM+Attention 3 val 0.0944 test 0.0672 5 19361 22 s
+LSTM+Attention 4 val 0.0721 test 0.0668 5 19361 21 s
+TCN+LSTM 0 val 0.0925 test 0.0644 5 26065 26 s
+TCN+LSTM 1 val 0.1144 test 0.0549 5 26065 31 s
+TCN+LSTM 2 val 0.0823 test 0.0606 6 26065 34 s
+TCN+LSTM 3 val 0.0773 test 0.054 5 26065 29 s
+TCN+LSTM 4 val 0.1034 test 0.0573 5 26065 29 s
+TCN 0 val 0.0993 test 0.0647 5 10305 13 s
+TCN 1 val 0.0953 test 0.063 5 10305 16 s
+TCN 2 val 0.1202 test 0.0609 5 10305 14 s
+TCN 3 val 0.0897 test 0.0711 5 10305 13 s
+TCN 4 val 0.1076 test 0.0721 5 10305 13 s
+/usr/local/lib/python3.13/site-packages/torch/nn/modules/conv.py:560: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1127.)
+  return F.conv2d(
+DeepLOB 0 val 0.0701 test 0.0201 6 61425 310 s
+DeepLOB 1 val 0.0603 test 0.0299 6 61425 281 s
+DeepLOB 2 val 0.0571 test 0.0284 5 61425 258 s
+DONE
